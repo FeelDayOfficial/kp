@@ -1,0 +1,6 @@
+2026-05-14T22:10:46.932076400 | NumberFormatException | For input string: "abc" | Record: D4;abc
+2026-05-14T22:10:46.942292500 | InvalidIdException | Порожній ID | Record: ;500
+2026-05-14T22:10:46.943287200 | InvalidRecordException | Неповний або некоректний запис | Record: E5;
+2026-05-14T22:10:46.944291800 | InvalidRecordException | Неповний або некоректний запис | Record: F6
+2026-05-14T22:10:46.944291800 | NumberFormatException | For input string: "xyz" | Record: J10;xyz
+2026-05-14T22:10:46.945292200 | InvalidRecordException | Неповний або некоректний запис | Record: ;
